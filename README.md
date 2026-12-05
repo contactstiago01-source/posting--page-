@@ -1,5 +1,9 @@
 # Posting Page
 
+> **Categoria:** Portfólio de desenvolvimento web  
+> **Área:** JavaScript e integração com API  
+> **Tipo:** aplicação demonstrativa.
+
 Pequena aplicação web para criar uma publicação e apresentar o resultado na própria página. O formulário envia os dados para a API de demonstração JSONPlaceholder.
 
 ## Funcionalidades
@@ -20,4 +24,4 @@ Abra `index.html` em um navegador com acesso à internet. O envio depende da dis
 HTML5, CSS3, JavaScript e Fetch API.
 
 ---
-Projeto de estudo — Tiago Caetano Melo.
+Projeto demonstrativo — Tiago Caetano Melo.
