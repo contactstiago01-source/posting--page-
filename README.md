@@ -1,44 +1,23 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-  <meta charset="UTF-8">
-  <title>Posting Page</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+# Posting Page
 
-  <main>
-    <section>
-      <h1>Criar Post</h1>
+Pequena aplicação web para criar uma publicação e apresentar o resultado na própria página. O formulário envia os dados para a API de demonstração JSONPlaceholder.
 
-      <form id="form-post">
-        <input 
-          type="text" 
-          id="titulo" 
-          placeholder="Digite o título" 
-          required
-        >
+## Funcionalidades
+- Formulário com título e conteúdo;
+- Envio de requisição HTTP POST;
+- Exibição do retorno da API;
+- Limpeza dos campos após o envio.
 
-        <textarea 
-          id="conteudo" 
-          placeholder="Escreva seu conteúdo"
-          required
-        ></textarea>
+## Estrutura
+- `index.html` — interface e formulário.
+- `style.css` — estilos.
+- `main.js` — evento do formulário e integração com a API.
 
-        <button type="submit">Postar</button>
-      </form>
-    </section>
+## Executar
+Abra `index.html` em um navegador com acesso à internet. O envio depende da disponibilidade da API JSONPlaceholder.
 
-    <section>
-      <h1>Post Criado</h1>
+## Tecnologias
+HTML5, CSS3, JavaScript e Fetch API.
 
-      <article>
-        <h2 id="renderizador-titulo"></h2>
-        <p id="renderizador-conteudo"></p>
-      </article>
-    </section>
-  </main>
-
-  <script src="main.js"></script>
-</body>
-</html>
+---
+Projeto de estudo — Tiago Caetano Melo.
