@@ -1,15 +1,15 @@
 # Posting Page
 
-> **Categoria:** Portfólio de desenvolvimento web  
-> **Área:** JavaScript e integração com API  
-> **Tipo:** aplicação demonstrativa.
+> **Categoria:** Estudos e projetos acadêmicos  
+> **Área:** desenvolvimento web — JavaScript e integração com API  
+> **Contexto:** atividade prática de programação.
 
-Pequena aplicação web para criar uma publicação e apresentar o resultado na própria página. O formulário envia os dados para a API de demonstração JSONPlaceholder.
+Projeto desenvolvido durante os estudos para praticar a criação de formulários, manipulação de elementos da página e envio de requisições HTTP. A aplicação permite escrever uma publicação e enviar os dados para a API pública JSONPlaceholder, utilizada no exercício.
 
-## Funcionalidades
+## Funcionalidades trabalhadas
 - Formulário com título e conteúdo;
 - Envio de requisição HTTP POST;
-- Exibição do retorno da API;
+- Leitura e exibição da resposta da API;
 - Limpeza dos campos após o envio.
 
 ## Estrutura
@@ -17,11 +17,11 @@ Pequena aplicação web para criar uma publicação e apresentar o resultado na 
 - `style.css` — estilos.
 - `main.js` — evento do formulário e integração com a API.
 
-## Executar
+## Como executar
 Abra `index.html` em um navegador com acesso à internet. O envio depende da disponibilidade da API JSONPlaceholder.
 
-## Tecnologias
-HTML5, CSS3, JavaScript e Fetch API.
+## Tecnologias e conceitos praticados
+HTML5, CSS3, JavaScript, Fetch API, formulários, eventos e requisições HTTP.
 
 ---
-Projeto demonstrativo — Tiago Caetano Melo.
+Projeto acadêmico de aprendizado — Tiago Caetano Melo.
